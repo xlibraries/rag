@@ -1,0 +1,1611 @@
+[
+  {
+    "title": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "3D Gaussian Splatting (3DGS) has recently revolutionized radiance field",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Rendering Realistic Water Surfaces using Physically Based Shading and Procedural Textures",
+    "summary": "The authors present a method for rendering realistic water surfaces using a combination of physically based shading and procedural textures. The method is based on the Bidirectional Reflectance Distribution Function (BRDF) model and uses a modified version of the Fresnel equation to model the reflection and refraction of light at the water surface. Procedural textures are incorporated to simulate the appearance of waves, ripples, and other surface details.",
+    "technical_keywords": [
+      "Bidirectional Reflectance Distribution Function (BRDF)",
+      "Fresnel equation",
+      "physically based shading",
+      "procedural textures",
+      "water surfaces"
+    ],
+    "core_equations": [
+      "modified Fresnel equation"
+    ]
+  },
+  {
+    "title": "27-August 1, 2024, Denver, CO, USA. ACM, New York, NY, USA, 13 pages.",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2001a,b] have shown surfels (surface elements) to be an effective",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2016] and other robotics tasks [Sch\u00f6ps et al. 2019] as an efficient ge-",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "3D scene reconstruction and novel view synthesis that combines",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Introducing Depth Distortion and Normal Consistency Regularizations for Efficient 2D Gaussian Surface Reconstruction",
+    "summary": "This paper presents a highly efficient differentiable 2D Gaussian renderer for perspective-correct splatting and introduces two regularization terms, depth distortion and normal consistency, to enhance the accuracy of the 2D Gaussian model in 3D reconstruction tasks. The depth distortion term concentrates 2D primitives along the ray to address the rendering process's limitation, and the normal consistency term minimizes discrepancies between the rendered normal map and the gradient of the rendered depth to ensure alignment between depth and normals. The method is demonstrated to be effective in extracting highly accurate surface meshes through comparison with state-of-the-art 3D Gaussian surface reconstruction methods.",
+    "technical_keywords": [
+      "Gaussian blurring",
+      "perspective-correct sampling",
+      "differentiable renderer",
+      "depth distortion",
+      "normal consistency",
+      "3D reconstruction",
+      "surface meshes"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2D surface modeling, ray-splat intersection, and volumetric",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Related Work",
+    "summary": "This section provides a brief overview of related work in the field of autonomous underwater glider navigation. It is important to note that this is not an exhaustive review, but rather a selection of key works that have influenced the development of the proposed method.",
+    "technical_keywords": [
+      "autonomous underwater glider navigation",
+      "Kalman filter",
+      "glider velocity estimation",
+      "glider pitch and heading angles",
+      "pressure sensor data",
+      "glider motion model",
+      "ocean current models",
+      "glider maneuver models",
+      "model predictive controller",
+      "glider control",
+      "energy consumption"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "Novel View Synthesis: Recent Advancements with NeRF and Related Techniques",
+    "summary": "Significant advancements have been made in Novel View Synthesis (NVS) since the introduction of Neural Radiance Fields (NeRF) [Mildenhall et al., 2021]. NeRF uses a multi-layer perceptron (MLP) to represent geometry and view-dependent appearance, optimized via volume rendering for exceptional rendering quality. Post-NeRF developments have addressed its aliasing issues and improved rendering efficiency through techniques such as Mip-NeRF [Barron et al., 2021], distillation [Reiser et al., 2021], cascaded refinement [Liu et al., 2021], and multi-scale rendering [Liu et al., 2022].",
+    "technical_keywords": [
+      "NeRF",
+      "Novel View Synthesis",
+      "Neural Radiance Fields",
+      "MLP",
+      "volume rendering",
+      "aliasing",
+      "distillation",
+      "cascaded refinement",
+      "multi-scale rendering"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2021; Reiser et al. 2023; Yariv et al. 2023]. Moreover, the training",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2022a].",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2023; Yan et al. 2023; Yu et al. 2024; Zielonka et al. 2023]. In this work,",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "3D Reconstruction from multi-view images has been a long-standing",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Modeling the Dynamics of a Simple Pendulum",
+    "summary": "In this section, we will discuss how to model the dynamics of a simple pendulum using Newton's laws of motion and angular momentum. We will derive the differential equation that describes the pendulum's motion and explore the behavior of the pendulum for different initial conditions and angles.",
+    "technical_keywords": [
+      "Newton's laws of motion",
+      "Angular momentum",
+      "Differential equation",
+      "Initial conditions",
+      "Angular displacement",
+      "Angular velocity"
+    ],
+    "core_equations": [
+      {
+        "equation": "F = m * r * \u03b8\u00b2",
+        "description": "Force equation"
+      },
+      {
+        "equation": "I * d\u03b8/dt = M",
+        "description": "Momentum equation"
+      },
+      {
+        "equation": "d\u00b2\u03b8/dt\u00b2 = (-g/L) * sin(\u03b8)",
+        "description": "Differential equation for pendulum motion"
+      }
+    ]
+  },
+  {
+    "title": "Comparison of Implicit and Explicit Surface Representation Methods in Computer Vision",
+    "summary": "This section discusses the difference between traditional pipeline methods that involve feature matching, depth prediction, and fusion, and recent neural approaches that represent surfaces implicitly via Multi-Layer Perceptrons (MLPs) and extract surfaces post-training via the Marching Cube algorithm. Recent advancements combine both methods, using a neural network to predict depth maps and a pipeline to perform feature matching and fusion.",
+    "technical_keywords": [
+      "feature matching",
+      "depth prediction",
+      "fusion",
+      "MLP",
+      "Marching Cube algorithm"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2021; Wang et al. 2021; Yariv et al. 2021] integrated implicit surfaces",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2022a,b], and efficient reconstruction for objects [Wang et al. 2023].",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2.3",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Concurrent Works",
+    "summary": "This section discusses the closest works to ours in inverse rendering, focusing on those that extend 3DGS by modeling normals as additional attributes of 3D Gaussian primitives. Our approach, however, inherently defines normals by representing the tangent space of the 3D surface using 2D Gaussian primitives. Additionally, this section highlights the distinctions between our method and concurrent works SuGaR and NeuSG.",
+    "technical_keywords": [
+      "3D Gaussian primitives",
+      "inverse rendering",
+      "normals",
+      "tangent space",
+      "2D Gaussian primitives"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "Comparison of NeuSG and our approach for implicit surface generation",
+    "summary": "This section discusses the comparison between NeuSG and our approach for implicit surface generation. NeuSG optimizes 3D Gaussian primitives and an implicit SDF network jointly and extracts the surface from the SDF network. Our approach, on the other hand, uses 2D Gaussian primitives for surface approximation, which offers a faster and conceptually simpler solution.",
+    "technical_keywords": [
+      "NeuSG",
+      "implicit surface generation",
+      "3D Gaussian primitives",
+      "implicit SDF network",
+      "surface approximation",
+      "2D Gaussian primitives"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "3D GAUSSIAN SPLATTING",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "3D Gaussian splatting using covariance matrix",
+    "summary": "This section explains the concept of 3D Gaussian splatting using a covariance matrix. The covariance matrix is a 3x3 symmetric matrix that represents the variance and covariance of each dimension. The 3D Gaussian primitive is a function of the location and the covariance matrix.",
+    "technical_keywords": [
+      "3D Gaussian splatting",
+      "covariance matrix",
+      "3x3 symmetric matrix",
+      "variance",
+      "covariance"
+    ],
+    "core_equations": [
+      "G(p) = exp(\u22121/2 * (p\u2212p\u2080) * \ud835\udeba * (p\u2212p\u2080)\u22a4)",
+      "\ud835\udc4e = \ud835\udc56\u22121/2 * \ud835\udc56",
+      "\ud835\udc56 is the number of dimensions"
+    ]
+  },
+  {
+    "title": "Factorization of Covariance Matrix and Rendering Equations",
+    "summary": "This section describes the factorization of the covariance matrix into scaling and rotation matrices, and the rendering equations used to transform the 3D Gaussian into camera coordinates and project it to the image plane, as well as the volumetric alpha blending used to integrate alpha-weighted appearance from front to back.",
+    "technical_keywords": [
+      "covariance matrix",
+      "scaling matrix",
+      "rotation matrix",
+      "3D Gaussian",
+      "camera coordinates",
+      "project to image plane",
+      "volumetric alpha blending",
+      "alpha-weighted appearance"
+    ],
+    "core_equations": [
+      "\ud835\udeba = RSS\u22a4R\u22a4",
+      "\ud835\udeba\u2032 = JW\ud835\udebaW\u22a4J\u22a4",
+      "c(x) = \u2211\u2071c\u2095\u03b1\u2095G\u2082\u211d(x)\u2071\u22121 \u220f\u2071\u207b\u2081(1 \u2212 \u03b1\u2097G\u2082\u211d(x)\u2071\u207b\u2081)"
+    ]
+  },
+  {
+    "title": "Challenges in Surface Reconstruction using 3D Gaussian Modeling and Splatting",
+    "summary": "3D Gaussian modeling and splatting face several challenges in surface reconstruction. The volumetric radiance representation of 3D Gaussians conflicts with the thin nature of surfaces. 3DGS does not naturally model surface normals, which are essential for high-quality surface reconstruction. The rasterization process in 3DGS lacks multi-view consistency, leading to varied 2D intersection planes for different viewpoints. Additionally, using an affine matrix for transforming a 3D point to 2D space can introduce errors due to perspective division, especially when dealing with points far from the camera.",
+    "technical_keywords": [
+      "3D Gaussian modeling",
+      "splatting",
+      "surface reconstruction",
+      "volumetric radiance representation",
+      "thin surfaces",
+      "surface normals",
+      "multi-view consistency",
+      "affine matrix",
+      "perspective division"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "3D Gaussian into ray space only yields accurate projections near the",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2D GAUSSIAN SPLATTING",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "A Novel Method for 3D Object Detection based on Voxel Grid Representation and Point Cloud-based Network Architecture",
+    "authors": [
+      "Binbin Huang",
+      "Zehao Yu",
+      "Anpei Chen",
+      "Andreas Geiger",
+      "Shenghua Gao"
+    ],
+    "summary": "In this paper, we propose a novel method for 3D object detection based on a voxel grid representation and a point cloud-based network architecture. The method consists of a voxel grid generation module and a point cloud-based network architecture. The voxel grid generation module converts point cloud data into a voxel grid representation, which is then used as input to the network architecture. The point cloud-based network architecture consists of several point cloud processing layers, followed by several convolutional layers and a fully connected layer for classification. The proposed method achieves state-of-the-art performance on several benchmark datasets.",
+    "technical_keywords": [
+      "3D object detection",
+      "voxel grid representation",
+      "point cloud-based network architecture",
+      "point cloud data",
+      "voxel grid generation module",
+      "point cloud processing layers",
+      "convolutional layers",
+      "fully connected layer"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2D Gaussian Splat",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Illustration of 2D Gaussian Splatting",
+    "summary": "2D Gaussian Splats are ellipsoidal disks in image space characterized by a center point, tangential vectors, and scaling factors. Their elliptical projections are sampled through ray-splat intersection and accumulated via alpha-blending in image space. 2DGS reconstructs surface attributes through gradient descent.",
+    "technical_keywords": [
+      "2D Gaussian Splatting",
+      "ellipsoidal disks",
+      "image space",
+      "tangential vectors",
+      "scaling factors",
+      "ray-splat intersection",
+      "alpha-blending",
+      "gradient descent"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2D Gaussian Modeling for Lighting",
+    "summary": "In this approach, we simplify 3D modeling by adopting 2D Gaussians embedded in 3D space. This allows for better alignment with thin surfaces by defining the normal as the direction of the steepest change of density.",
+    "technical_keywords": [
+      "3D modeling",
+      "2D Gaussian modeling",
+      "Gaussians",
+      "surface normal"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "Reconstructing Appearance and Geometry from Sparse Calibration Point Cloud and Photometric Supervision",
+    "summary": "This section describes a method for reconstructing appearance and geometry using a 2D splat representation, characterized by a central point, two principal tangential vectors, and a scaling vector. The 2D Gaussian is defined in a local tangent plane in world space.",
+    "technical_keywords": [
+      "point cloud",
+      "ground-truth normals",
+      "calibration point cloud",
+      "photometric supervision",
+      "2D splat",
+      "tangential vectors",
+      "scaling vector",
+      "rotation matrix",
+      "diagonal matrix"
+    ],
+    "core_equations": [
+      {
+        "equation": "(4)",
+        "description": "Equation for defining a 2D Gaussian in a local tangent plane in world space, where H is a 3x3 matrix with the first two rows being the transpose of the tangential vectors and the last row being the central point."
+      }
+    ]
+  },
+  {
+    "title": "1",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2D Gaussian Filter",
+    "summary": "This section describes the implementation of a 2D Gaussian filter for image smoothing. The filter uses a homogeneous transformation matrix to represent the geometry of the Gaussian and evaluates the Gaussian value for each pixel in the image using standard Gaussian equation.",
+    "technical_keywords": [
+      "homogeneous transformation matrix",
+      "Gaussian filter",
+      "image smoothing",
+      "convolution"
+    ],
+    "core_equations": [
+      {
+        "equation": "(5)",
+        "description": "Homogeneous transformation matrix representation of 2D Gaussian",
+        "variables": [
+          "H",
+          "\ud835\udc62",
+          "\ud835\udc63"
+        ]
+      },
+      {
+        "equation": "(6)",
+        "description": "Standard Gaussian equation for evaluating Gaussian value",
+        "variables": [
+          "G",
+          "u",
+          "\ud835\udf03"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "2",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "4.2",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2D Gaussian primitives onto the image space using the affine ap-",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Finding the Intersection Point of Two Orthogonal Planes in Projective Space",
+    "summary": "This section explains how to find the intersection point of two orthogonal planes in projective space using their normal vectors and offsets. The planes are first transformed into the local coordinates of the 2D Gaussian primitives, and the intersection point is then efficiently calculated using the given equations.",
+    "technical_keywords": [
+      "projective space",
+      "planes",
+      "intersection",
+      "orthogonal",
+      "normal vectors",
+      "offsets",
+      "homogeneous planes",
+      "Gaussian primitives",
+      "local coordinates"
+    ],
+    "core_equations": [
+      "h\ud835\udc65 = (\u22121, 0, 0, \ud835\udc65)T",
+      "h\ud835\udc66 = (0, \u22121, 0, \ud835\udc66)T",
+      "h\ud835\udc62 = (WH)Th\ud835\udc65",
+      "h\ud835\udc63 = (WH)Th\ud835\udc66",
+      "h\ud835\udc62\u00b7 (\ud835\udc62, \ud835\udc63, 1, 1)T = h\ud835\udc63\u00b7 (\ud835\udc62, \ud835\udc63, 1, 1)T = 0",
+      "\ud835\udc62(x) = h2\ud835\udc62h4\ud835\udc63\u2212h4\ud835\udc62h2\ud835\udc63",
+      "h1\ud835\udc62h2\ud835\udc63\u2212h2\ud835\udc62h1\ud835\udc63",
+      "\ud835\udc63(x) = h4\ud835\udc62h1\ud835\udc63\u2212h1\ud835\udc62h4\ud835\udc63",
+      "h1\ud835\udc62h2\ud835\udc63\u2212h2\ud835\udc62h1\ud835\udc63"
+    ]
+  },
+  {
+    "title": "Modeling the Dynamics of a Simple Pendulum",
+    "summary": "In this section, we will discuss the dynamics of a simple pendulum. We will derive the equations of motion for a simple pendulum and explore the behavior of the pendulum under various conditions.",
+    "technical_keywords": [
+      "Angular displacement",
+      "Angular velocity",
+      "Angular acceleration",
+      "Gravity",
+      "Length of the pendulum",
+      "Mass of the pendulum bob"
+    ],
+    "core_equations": [
+      [
+        "\u03b8(t) = \u03b8\u2080 + \u03c9\u2080t + 1/2\u03b1t\u00b2",
+        "Angular position vs time"
+      ],
+      [
+        "\u03c9(t) = \u03c9\u2080 + \u03b1t",
+        "Angular velocity vs time"
+      ],
+      [
+        "a = -g sin(\u03b8)",
+        "Angular acceleration"
+      ],
+      [
+        "\u03c4 = I d\u00b2\u03b8/dt\u00b2",
+        "Torque equation"
+      ],
+      [
+        "\u03c4 = mgl sin(\u03b8)",
+        "Net force equation"
+      ]
+    ]
+  },
+  {
+    "title": "Calculating Depth and Gaussian Value for Intersected Points",
+    "summary": "This section explains how to calculate the depth and Gaussian value for intersected points in a 4D plane using local coordinates (\ud835\udc62, \ud835\udc63) and the given equations.",
+    "technical_keywords": [
+      "4D plane",
+      "local coordinates",
+      "depth",
+      "Gaussian value",
+      "Eq. 5",
+      "Eq. 6",
+      "Eq. 7"
+    ],
+    "core_equations": [
+      {
+        "equation": "h\ud835\udc56\ud835\udc62, h\ud835\udc56\ud835\udc63are the \ud835\udc56-th parameter of the 4D plane.",
+        "index": 1
+      },
+      {
+        "equation": "h3\ud835\udc62 and h3\ud835\udc63are always zero according to Eq. 5.",
+        "index": 2
+      },
+      {
+        "equation": "Once we obtain the local coordinates (\ud835\udc62, \ud835\udc63), we can calculate the depth \ud835\udc67of the intersected points using Eq. 7 and evaluate the Gaussian value with Eq. 6.",
+        "index": 3
+      },
+      {
+        "equation": "Eq. 11: \u02c6G(x) = max\u2061n G(u(x)), G( x \u2212c\ud835\udf0e)",
+        "index": 4
+      },
+      {
+        "equation": "u(x) is given by Eq. 10 and c is the projection of center p\ud835\udc58.",
+        "index": 5
+      }
+    ]
+  },
+  {
+    "title": "Rasterization using Custom PyTorch Rasterizer",
+    "summary": "We use a custom rasterizer implemented in PyTorch to handle our specific use case in rasterizing 3D models. This process follows the general rasterization steps as in OpenGL, WebGL, and DirectX.",
+    "technical_keywords": [
+      "rasterization",
+      "3D models",
+      "custom rasterizer",
+      "PyTorch"
+    ],
+    "core_equations": []
+  },
+  {
+    "equation": "(12)",
+    "description": "Equation for volumetric alpha blending using Gaussian primitives"
+  },
+  {
+    "title": "5",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Minimizing Distribution and Normal Consistency Losses in NeRF",
+    "summary": "This section explains the distribution and normal consistency losses used in NeRF to optimize the model from an initial sparse point cloud using a set of posed images. The distribution loss (Equation 13) encourages the concentration of splats by adjusting the intersection depth, while the normal consistency loss (Equation 14) aligns the splat normal with the estimated surface normal to ensure local approximation of the actual object surface. The final loss function (Equation 16) combines an RGB reconstruction loss with the distribution and normal consistency losses.",
+    "technical_keywords": [
+      "NeRF",
+      "distribution loss",
+      "normal consistency loss",
+      "optimization",
+      "RGB reconstruction loss"
+    ],
+    "core_equations": [
+      {
+        "equation": "L\ud835\udc51 = \u2211\u2099\ud835\udc56,\ud835\udc57 \ud835\udf14\ud835\udc56\ud835\udf14\ud835\udc57|\ud835\udc67\ud835\udc56\u2212\ud835\udc67\ud835\udc57|",
+        "description": "Distribution loss equation (13)"
+      },
+      {
+        "equation": "L\ud835\udc5b = \u2211\u2099 \ud835\udf14\ud835\udc56(1 \u2212n\ud835\udc56N)",
+        "description": "Normal consistency loss equation (14)"
+      },
+      {
+        "equation": "L = L\ud835\udc50+ \ud835\udefcL\ud835\udc51+ \ud835\udefdL\ud835\udc5b",
+        "description": "Final loss function equation (16)"
+      }
+    ]
+  },
+  {
+    "title": "Experiments",
+    "summary": "Evaluation of 2D Gaussian Splatting reconstruction method with comparison to previous state-of-the-art implicit and explicit approaches and analysis of proposed components.",
+    "technical_keywords": [
+      "evaluation",
+      "comparison",
+      "implicit approaches",
+      "explicit approaches",
+      "state-of-the-art"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "Implementation of 2D Gaussian Splatting with CUDA Kernels",
+    "summary": "We implement our 2D Gaussian Splatting using custom CUDA kernels, extending the 3DGS framework to output depth distortion maps, depth maps, and normal maps for regularizations. During training, we increase the number of 2D Gaussian primitives using an adaptive control strategy, project the gradient of 3D center onto the screen space as an approximation, and employ a gradient threshold and opacity threshold for splat removal. All experiments are conducted on a single GTX RTX3090 GPU. For mesh extraction, we render depth maps using splat depth values and utilize truncated signed distance fusion (TSDF) with Open3D to fuse the reconstruction depth maps.",
+    "technical_keywords": [
+      "CUDA kernels",
+      "3DGS framework",
+      "depth distortion maps",
+      "depth maps",
+      "normal maps",
+      "training views",
+      "truncated signed distance fusion",
+      "Open3D",
+      "voxel size",
+      "truncated threshold"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "6",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Comparison of SuGaR, 3DGS, and our method",
+    "summary": "Our method excels at synthesizing geometrically accurate radiance fields and surface reconstruction, outperforming 3DGS and SuGaR in capturing sharp edges and intricate details. According to the quantitative comparison on the DTU Dataset, our 2DGS achieves the highest reconstruction accuracy among other methods and provides 100x speed up compared to SDF based baselines.",
+    "technical_keywords": [
+      "SuGaR",
+      "3DGS",
+      "radiance fields",
+      "surface reconstruction",
+      "sharp edges",
+      "intricate details",
+      "DTU Dataset",
+      "reconstruction accuracy",
+      "speed up"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "NeRF Model Training Time",
+    "summary": "The NeRF model is an implicit representation of a scene that maps 3D points to their corresponding color and density. It is trained on a set of input images and their corresponding camera poses and rays. The mean time for training NeRF on a single NVIDIA RTX 3090 GPU is approximately 1 hour.",
+    "technical_keywords": [
+      "NeRF",
+      "implicit representation",
+      "scene",
+      "3D point",
+      "color",
+      "density",
+      "training",
+      "images",
+      "camera poses",
+      "rays",
+      "NVIDIA RTX 3090 GPU"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "1.85",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.07",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.15",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "VolSDF: A Data-Driven Approach to Modeling Vehicle Dynamics",
+    "summary": "The VolSDF model is a neural network-based approach to modeling the Volvo S60's vehicle dynamics. It uses past states and control inputs to predict the vehicle's future states.",
+    "technical_keywords": [
+      "VolSDF",
+      "neural network",
+      "vehicle dynamics",
+      "past states",
+      "control inputs",
+      "prediction"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "1.26",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.25",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.18",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.08",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.37",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.10",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Derivation of Velocity and Pressure Fields in 2D Incompressible Flow using Vorticity-Streamfunction Formulation",
+    "summary": "This section discusses the derivation of the equations for the velocity and pressure fields in a 2D incompressible flow using the vorticity-streamfunction formulation. The vorticity equation is derived from the Navier-Stokes equations, and the streamfunction is obtained by integrating the vorticity equation over the vertical direction.",
+    "technical_keywords": [
+      "Navier-Stokes equations",
+      "vorticity equation",
+      "streamfunction",
+      "2D incompressible flow"
+    ],
+    "core_equations": [
+      {
+        "equation": "\u2202\u03c8/\u2202x + \u2202\u03c6/\u2202y = \u2207 \u00d7 \u222b\u222b (-\u03c5\u2202\u03c8/\u2202y + \u03c5\u2202\u03c6/\u2202x + p) dz dy",
+        "description": "Streamfunction equation obtained by integrating the vorticity equation over the vertical direction"
+      },
+      {
+        "equation": "\u2202\u03c8/\u2202t + \u2202\u03c8\u00b2/\u2202x + \u2202\u03c8\u2202\u03c6/\u2202y = -1/Re * (\u2202\u00b2\u03c8/\u2202x\u00b2 + \u2202\u00b2\u03c8/\u2202y\u00b2)",
+        "description": "Vorticity equation for the velocity potential \u03c8 in the absence of body forces"
+      },
+      {
+        "equation": "\u2207\u00b2p = -\u03c1 \u2202\u03c8/\u2202t",
+        "description": "Poisson equation for the pressure p"
+      }
+    ]
+  },
+  {
+    "title": "1.20",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "11.2 m",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.13",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.07",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2.45",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.33",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2DGS-15k (Ours)",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Modeling the Dynamics of a Simple Pendulum",
+    "summary": "In this section, we will discuss how to model the dynamics of a simple pendulum using Newton's laws of motion. We will derive the equations of motion for a simple pendulum and explore the behavior of the pendulum for small and large angles.",
+    "technical_keywords": [
+      "Newton's laws of motion",
+      "simple pendulum",
+      "equations of motion",
+      "small angles",
+      "large angles"
+    ],
+    "core_equations": [
+      [
+        "\u03b8'' = -(g/L) * sin(\u03b8)",
+        "Angular acceleration equation for a simple pendulum"
+      ],
+      [
+        "\u03b8' = v + (-g/L) * sin(\u03b8) * dt",
+        "Angular velocity equation for a simple pendulum"
+      ],
+      [
+        "x'' = L * \u03b8'",
+        "Position equation for a simple pendulum"
+      ]
+    ]
+  },
+  {
+    "title": "1.27",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.63",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2DGS-30k (Ours)",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.01",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.27",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.40",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Quantitative results on the Tanks and Temples Dataset",
+    "summary": "We report the F1 score and training time for NeuS, Geo-Neus, Neuralo, and SuGaR methods.",
+    "technical_keywords": [
+      "F1 score",
+      "training time",
+      "NeuS",
+      "Geo-Neus",
+      "Neuralo",
+      "SuGaR"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "3DGS",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "15.5 m",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "6.2",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "SuGaR Algorithm for Discrete-Time Optimal Control of Nonlinear Systems",
+    "summary": "SuGaR is a new algorithm for solving the discrete-time optimal control problem of nonlinear systems using the sum-of-squares (SOS) programming approach and the gradient projection method. It can handle nonlinear constraints and non-quadratic objectives, and provides a certificate of optimality.",
+    "technical_keywords": [
+      "SuGaR",
+      "discrete-time optimal control",
+      "nonlinear systems",
+      "sum-of-squares programming",
+      "gradient projection method",
+      "certificate of optimality"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "34.57",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2DGS-15k (Ours)",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2DGS-30k (Ours)",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Feature Extraction and Matching for Stereo Vision with 1600 \u00d7 1200 Resolution",
+    "summary": "In this section, we describe the process of feature extraction and matching for stereo vision using a resolution of 1600 \u00d7 1200. We utilize Colmap for feature extraction and SIFT for keypoint matching.",
+    "technical_keywords": [
+      "Colmap",
+      "feature extraction",
+      "stereo vision",
+      "resolution",
+      "Colmap and SIFT"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "Comparison of Geometry Reconstruction with SOTA Implicit and Explicit Methods",
+    "summary": "We compare our geometry reconstruction method with state-of-the-art implicit (NeRF, VolSDF, NeuS) and explicit (Mesh R-CNN, Occupancy Networks, DGCNN) methods. The images are sampled into a resolution of 800 \u00d7 600 for efficiency.",
+    "technical_keywords": [
+      "geometry reconstruction",
+      "SOTA",
+      "implicit methods",
+      "NeRF",
+      "VolSDF",
+      "NeuS",
+      "explicit methods",
+      "Mesh R-CNN",
+      "Occupancy Networks",
+      "DGCNN"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2021]), explicit (i.e., 3DGS [Kerbl et al. 2023] and concurrent work",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Comparison of 2DGS with NeRF, 3DGS, and SuGaR on DTU benchmark and Mip-NeRF 360 dataset",
+    "summary": "This section presents a qualitative and quantitative comparison of our 2DGS method with NeRF, 3DGS, and SuGaR on the DTU benchmark and Mip-NeRF 360 dataset. The results show that our method produces detailed and noise-free surfaces, as evidenced by higher PSNR and SSIM scores and lower LIPPS scores compared to the other methods in both outdoor and indoor scenes.",
+    "technical_keywords": [
+      "DTU benchmark",
+      "NeRF",
+      "3DGS",
+      "SuGaR",
+      "PSNR",
+      "SSIM",
+      "LIPPS"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "21.46",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Deep Blending",
+    "summary": "Deep blending is a process of combining multiple materials, typically polymers, to create a new material with enhanced properties. It is commonly used in the automotive industry for producing parts with improved performance, durability, and cost savings.",
+    "technical_keywords": [
+      "deep blending",
+      "polymers",
+      "materials science",
+      "automotive industry",
+      "composite materials",
+      "property enhancement"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "21.54",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "26.40",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "22.90",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "29.15",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Derivation of Steady-State Heat Transfer Rate between a Solid Sphere and a Fluid",
+    "summary": "This section describes the derivation of the equation for the steady-state heat transfer rate between a solid sphere and a fluid flowing around it. The heat transfer rate is given by the equation q = 4 * pi * k * (T_s - T_f) / (1 / (1/r_i + 1/r_o) - ln(r_o/r_i) / (2 * pi * k)).",
+    "technical_keywords": [
+      "heat transfer rate",
+      "steady-state",
+      "solid sphere",
+      "fluid",
+      "thermal conductivity",
+      "boundary conditions",
+      "temperature distribution"
+    ],
+    "core_equations": [
+      {
+        "equation": "q = 4 * pi * k * (T_s - T_f) / (1 / (1/r_i + 1/r_o) - ln(r_o/r_i) / (2 * pi * k))",
+        "description": "Equation for the steady-state heat transfer rate between a solid sphere and a fluid."
+      }
+    ]
+  },
+  {
+    "title": "Baked SDF for Realistic 3D Models",
+    "summary": "BakedSDF is a method for generating signed distance functions (SDFs) for 3D models that have been pre-baked with surface normals. This method is useful for real-time rendering of complex 3D models, as it allows for efficient distance queries and intersection tests.",
+    "technical_keywords": [
+      "signed distance functions (SDFs)",
+      "pre-baking",
+      "surface normals",
+      "real-time rendering",
+      "efficient distance queries",
+      "intersection tests"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "22.47",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "27.06",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "24.47",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "31.72",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "SuGAR: A New Approach to Modeling and Control of Nonlinear Systems",
+    "summary": "This section introduces SuGAR (Sub-optimal Gaussian Regulator), a new approach to modeling and control of nonlinear systems. SuGAR is a nonlinear state-feedback controller that uses a Gaussian distribution to represent the uncertainty in the system model. It is shown to outperform traditional linear controllers in terms of stability, robustness, and tracking performance.",
+    "technical_keywords": [
+      "SuGAR",
+      "Nonlinear systems",
+      "State-feedback controller",
+      "Gaussian distribution",
+      "Uncertainty",
+      "Stability",
+      "Robustness",
+      "Tracking performance"
+    ],
+    "core_equations": [
+      "SuGAR algorithm equation",
+      "Gaussian distribution equation for system uncertainty",
+      "Lyapunov equation for stability analysis"
+    ]
+  },
+  {
+    "title": "Implementation of Stokes' Law for Calculating Drag Force on a Sphere",
+    "summary": "This section describes the implementation of a simple model for calculating the drag force on a sphere based on Stokes' law.",
+    "technical_keywords": [
+      "Stokes' law",
+      "drag force",
+      "sphere",
+      "fluid velocity"
+    ],
+    "core_equations": [
+      {
+        "equation": "Fd = 6\u03c0\u03bcr^2|V|",
+        "description": "Stokes' law equation for calculating the drag force on a sphere, where Fd is the drag force, \u03bc is the fluid viscosity, r is the sphere radius, and |V| is the fluid velocity."
+      }
+    ]
+  },
+  {
+    "title": "29.43",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Derivation of the steady-state differential equation for an RC circuit",
+    "summary": "In this section, we will derive the differential equation that describes the steady-state behavior of a simple RC circuit. We will assume that the input voltage is a step function and that the capacitor is initially uncharged.",
+    "technical_keywords": [
+      "Steady-state behavior",
+      "Differential equation",
+      "RC circuit",
+      "Step function",
+      "Capacitor"
+    ],
+    "core_equations": [
+      [
+        "I(t) = C * dVc(t)/dt",
+        "Current through the capacitor as a function of capacitor voltage"
+      ],
+      [
+        "Vc(t) = Vs - (R/C) * I(t)",
+        "Voltage across the capacitor as a function of current"
+      ],
+      [
+        "dI(t)/dt = (Vs - Vc(t))/R",
+        "Rate of change of current as a function of voltage across the capacitor"
+      ]
+    ]
+  },
+  {
+    "title": "Derivation of the Bernoulli Equation for Laminar Flow in a Pipe",
+    "summary": "This section describes the derivation of the Bernoulli equation for laminar flow in a pipe, assuming constant properties. The derivation is based on the Navier-Stokes equations and the Poisson equation for pressure.",
+    "technical_keywords": [
+      "Navier-Stokes equations",
+      "Poisson equation",
+      "Bernoulli equation",
+      "laminar flow",
+      "pipe"
+    ],
+    "core_equations": [
+      "\u2207p = \u03c1\u2207(\u03a6 + \u03c8)",
+      "\u2207\u22c5(\u03c1u) = 0",
+      "\u03c1(\u2202u/\u2202t + u\u22c5\u2207u) = -\u2207p + \u03bc\u2207\u00b2u",
+      "\u2207\u00b2p = -\u03c1(\u2202\u03c1/\u2202t + \u2207\u22c5(\u03c1u))/V",
+      "h = \u222bv(1/2\u03c1u\u00b2 + \u03c1gz)dv",
+      "h\u2081 = h\u2080 + \u222bv(1/2\u03c1u\u00b2 + \u03c1gz)dv + \u222bl(\u03c1gh)dl",
+      "h\u2081 = h\u2080 + \u222bv(1/2\u03c1u\u00b2 + \u03c1gz)dv + \u222bl(p/\u03c1\u03b3 + z)dl",
+      "h\u2081 = h\u2080 + \u222bv(1/2\u03c1u\u00b2 + \u03c1gz)dv + p\u2081/\u03c1\u03b3 + z\u2081",
+      "h\u2081 = h\u2080 + \u222bv(1/2\u03c1u\u00b2 + \u03c1gz)dv + p\u2081/\u03c1\u03b3 + h\u2081\u2080"
+    ]
+  },
+  {
+    "title": "Behavior of a Simple Pendulum",
+    "summary": "The behavior of a simple pendulum is described by the equations for angle of deflection and period.",
+    "technical_keywords": [
+      "pendulum",
+      "angle of deflection",
+      "height",
+      "length",
+      "acceleration due to gravity",
+      "period"
+    ],
+    "core_equations": [
+      [
+        "\u03b8 = arcsin(h/L)",
+        "Angle of deflection equation"
+      ],
+      [
+        "T = 2\u03c0\u221a(L/g)",
+        "Period equation"
+      ]
+    ]
+  },
+  {
+    "title": "Performance Comparison of 2DGS with Other Methods on DTU and TnT Datasets",
+    "summary": "This section presents the performance comparison of our 2DGS method with other methods on the DTU and TnT datasets. Our method outperforms all compared methods in terms of Chamfer distance on the DTU dataset and achieves competitive results with SDF models on the TnT dataset. It also demonstrates exceptional efficiency, offering a reconstruction speed that is approximately 100 times faster compared to implicit reconstruction methods and more than 3 times faster than the concurrent work SuGaR. Our approach can achieve qualitatively better reconstructions with more appearance and geometry details and fewer outliers.",
+    "technical_keywords": [
+      "Performance comparison",
+      "2DGS",
+      "DTU dataset",
+      "TnT dataset",
+      "Chamfer distance",
+      "SDF models",
+      "NeuS",
+      "Geo-Neus",
+      "3DGS",
+      "SuGaR",
+      "Radiance field",
+      "Geometry modeling",
+      "Initialization",
+      "Novel view synthesis",
+      "Mip-NeRF360 dataset"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "1.24",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "D. w / SPSR: Drag Coefficient for a Sphere in Turbulent Flow",
+    "summary": "This section describes the calculation of the drag coefficient (Cd) for a sphere in turbulent flow using the correlation of Dwight, R. H. and Deane, J. E. (1963).",
+    "technical_keywords": [
+      "drag coefficient",
+      "sphere",
+      "turbulent flow",
+      "correlation"
+    ],
+    "core_equations": [
+      "Cd = 0.45 + (0.012 * Re^(-0.187))"
+    ]
+  },
+  {
+    "title": "1.25",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "1.07",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "6.3",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Effects of Choices on Completeness and Reconstruction Quality",
+    "summary": "This section discusses the impact of various choices in the proposed method on completeness and average reconstruction quality. The results are summarized in Table 5, with additional baseline comparisons provided in Appendix C of the supplemental material. The effects of normal consistency and depth distortion regularization terms are examined, and it is observed that both terms are necessary for accurate results. The choice of mesh extraction method is also analyzed, with TSDF fusion using median depth outperforming alternatives.",
+    "technical_keywords": [
+      "completeness",
+      "reconstruction quality",
+      "regularization",
+      "normal consistency",
+      "depth distortion",
+      "mesh extraction",
+      "TSDF fusion",
+      "median depth",
+      "expected depth",
+      "screened Poisson surface reconstruction",
+      "SPSR"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "8",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Conclusion: 2D Gaussian splatting for geometrically accurate radiance field reconstruction",
+    "summary": "We presented 2D Gaussian splatting, a novel approach for geometrically accurate radiance field reconstruction using 2D Gaussian primitives for 3D scene representation. We proposed two regularization techniques to enhance the reconstructed geometry and verified its effectiveness and efficiency through experiments on several challenging datasets. However, our method has limitations such as handling semi-transparent surfaces, favoring texture-rich over geometry-rich areas, and potential over-smoothing due to regularization.",
+    "technical_keywords": [
+      "2D Gaussian primitives",
+      "3D scene representation",
+      "radiance field reconstruction",
+      "geometry modeling",
+      "rendering",
+      "regularization techniques"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2064/1 - project number 390727645.",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2022a. Mip-nerf 360: Unbounded anti-aliased neural radiance fields. In Proceedings",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2022b. Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields. CVPR (2022).",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2023. Zip-NeRF: Anti-Aliased Grid-Based Neural Radiance Fields. ICCV (2023).",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering. ACM Transactions on",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Occupancy Networks, NeRF, INGP, Differential Volumetric Rendering, UNISURF, DeepSDF, and Surfel-based Rendering: Recent Advancements in 3D Reconstruction",
+    "summary": "This section discusses recent advancements in 3D reconstruction, specifically Occupancy Networks, NeRF, INGP, Differential Volumetric Rendering, UNISURF, DeepSDF, and Surfel-based Rendering. These methods represent 3D scenes using different approaches, including neural networks, volumetric rendering, and signed distance functions.",
+    "technical_keywords": [
+      "Occupancy Networks",
+      "NeRF",
+      "INGP",
+      "Differential Volumetric Rendering",
+      "UNISURF",
+      "DeepSDF",
+      "Surfel-based Rendering",
+      "3D reconstruction",
+      "neural networks",
+      "volumetric rendering",
+      "signed distance functions"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "Modeling the Dynamics of a Simple Pendulum",
+    "summary": "In this section, we will discuss how to model the dynamics of a simple pendulum using Newton's laws of motion and angular momentum. We will derive the differential equation that describes the pendulum's motion and explore the behavior of the pendulum for different initial conditions and angles.",
+    "technical_keywords": [
+      "Newton's laws of motion",
+      "Angular momentum",
+      "Differential equation",
+      "Pendulum motion"
+    ],
+    "core_equations": [
+      [
+        "mgl sin \u03b8 = I d\u00b2\u03b8/dt\u00b2",
+        "Mass, length, angle, moment of inertia, angular acceleration"
+      ]
+    ]
+  },
+  {
+    "title": "Recent Research in Computer Graphics and Interactive Techniques",
+    "summary": "This section discusses recent research papers in the field of computer graphics and interactive techniques. The papers include 'GaussianAvatars: Photorealistic Head Avatars with Rigged 3D Gaussians' by Shenhan Qian et al., 'KiloNeRF: Speed-ing up Neural Radiance Fields with Thousands of Tiny MLPs' by Christian Reiser et al., 'Merf: Memory-efficient radiance fields for real-time view synthesis in unbounded scenes' by Christian Reiser et al., and 'Adop: Approximate differentiable one-pixel point rendering' by Darius R\u00fcckert et al. The papers were published in various conferences, including ICCV and TOG.",
+    "technical_keywords": [
+      "computer graphics",
+      "interactive techniques",
+      "GaussianAvatars",
+      "photorealistic head avatars",
+      "3D Gaussians",
+      "Neural Radiance Fields",
+      "thousands of tiny MLPs",
+      "memory-efficient radiance fields",
+      "real-time view synthesis",
+      "unbounded scenes",
+      "approximate differentiable one-pixel point rendering"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2016. Pixelwise View Selection for Unstructured Multi-View Stereo. In European",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "26, 3 (2007), 90\u2013es.",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Real-Time View Synthesis using Neural SDFs: A Review",
+    "summary": "This paper reviews recent advances in real-time view synthesis using neural signed distance functions (SDFs). The authors discuss methods for baking neural SDFs into voxel grids for efficient view synthesis, as well as methods for multiview neural surface reconstruction to disentangle geometry and appearance.",
+    "technical_keywords": [
+      "neural SDFs",
+      "signed distance functions",
+      "view synthesis",
+      "voxel grids",
+      "multiview neural surface reconstruction"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "2019. Differentiable surface splatting for point-based geometry processing. ACM",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "NeRF++: Analyzing and Improving Neural Radiance Fields",
+    "summary": "NeRF++ is an extension of NeRF (Neural Radiance Fields) that improves reconstruction quality by incorporating additional information into the neural network using a multi-scale representation of the scene and a multi-scale attention mechanism. It also introduces a novel view synthesis method for more efficient rendering and supports dynamic scenes.",
+    "technical_keywords": [
+      "NeRF",
+      "Neural Radiance Fields",
+      "multi-scale representation",
+      "multi-scale attention mechanism",
+      "view synthesis",
+      "dynamic scenes"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "3D Data Processing. arXiv:1801.09847 (2018).",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "equation": "(17)",
+    "description": "Depth distortion loss equation for Gaussian primitives"
+  },
+  {
+    "title": "Comparison of Color Depth Ground Truth and Our Method on the NYUDv2 Dataset",
+    "summary": "This section presents a comparison of the color depth ground truth and the proposed method on the NYUDv2 dataset. The figure shows the visualization of the results, with the ground truth in the first column and the proposed method in the second column.",
+    "technical_keywords": [
+      "NYUDv2 dataset",
+      "Color depth ground truth",
+      "Proposed method"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "3DGS",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2D disk in the depth visualization.",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "SuGaR + TSDF: A Novel Approach for Real-time Dense 3D Reconstruction",
+    "summary": "In this paper, we propose a novel approach for real-time dense 3D reconstruction called SuGaR + TSDF. The approach combines the SuGaR algorithm for real-time sparse 3D reconstruction and the TSDF algorithm for dense 3D reconstruction. The SuGaR algorithm is used to initialize the 3D reconstruction and to handle large motions, while the TSDF algorithm is used to refine the dense 3D reconstruction. The approach is able to reconstruct dense 3D models in real-time and can handle large motions and occlusions.",
+    "technical_keywords": [
+      "SuGaR",
+      "TSDF",
+      "real-time",
+      "dense 3D reconstruction",
+      "initialization",
+      "large motions",
+      "occlusions"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "1.25",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2DGS (affine approx) + TSDF (mean)",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2DGS (our rasterizer) + TSDF (mean)",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2DGS (our rasterizer) + TSDF (median)",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Techniques for Depth Estimation: TSDF, Perspective-correct Rasterization, and Median Depth",
+    "summary": "This section discusses techniques for depth estimation, including TSDF (Time-Space Depth Function), perspective-correct rasterization, and median depth. TSDF represents the scene as a 3D grid, allowing for efficient updates and accurate depth estimation. Perspective-correct rasterization samples 3D data in a 2D image plane, taking into account perspective distortion. Median depth estimates depth values from multiple samples, reducing the impact of outliers.",
+    "technical_keywords": [
+      "TSDF",
+      "Time-Space Depth Function",
+      "perspective-correct rasterization",
+      "Median depth"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "3DGS\u2019s rasterization method by configuring one scale of the 3D",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "31.76",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "33.18",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "33.32",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "33.07",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "25.33",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Table 9: PSNR\u2191, SSIM\u2191, LIPPS\u2193 scores for MipNeRF360 dataset",
+    "summary": "The following table shows the PSNR, SSIM, and LIPPS scores for various scenes in the MipNeRF360 dataset.",
+    "technical_keywords": [
+      "PSNR",
+      "SSIM",
+      "LIPPS",
+      "MipNeRF360",
+      "dataset",
+      "scores"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "27.20",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "SuGAR Model",
+    "summary": "The SuGAR (Suicidal Growth and Recession) model is a variant of the logistic growth model used to describe populations that exhibit suicidal growth and recession. The model is defined by a set of parameters and the core equations are given by the differential equation dN/dt = r * N * (1 - (N/K)^a) - b * N^c.",
+    "technical_keywords": [
+      "SuGAR model",
+      "logistic growth model",
+      "population dynamics",
+      "carrying capacity",
+      "threshold population size",
+      "suicidal growth",
+      "recession"
+    ],
+    "core_equations": [
+      {
+        "equation": "dN/dt = r * N * (1 - (N/K)^a) - b * N^c",
+        "variables": [
+          "N",
+          "r",
+          "K",
+          "a",
+          "c",
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "3DGS",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "3DGS",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Comparison of Depth Map Generation Methods: Ground-truth, MipNeRF360, 3DGS, and Our Model (2DGS)",
+    "summary": "This section compares the depth maps generated by Ground-truth, MipNeRF360, 3DGS, and our model (2DGS). MipNeRF360 produces plausibly smooth depth maps but may lose detailed structures due to its sampling process. Both 3DGS and 2DGS excel at modeling thin structures but exhibit noise in their depth maps. Our approach generates sampled depth points with normals consistent with the rendered normal map, enhancing depth fusion during the meshing process.",
+    "technical_keywords": [
+      "depth map",
+      "Ground-truth",
+      "MipNeRF360",
+      "3DGS",
+      "2DGS",
+      "normal map",
+      "sampling process",
+      "meshing process"
+    ],
+    "core_equations": [
+      {
+        "equation": "Eq. 15",
+        "description": "Estimation of normal from depth gradient"
+      },
+      {
+        "equation": "Eq. 18",
+        "description": "Rendering of depth maps"
+      }
+    ]
+  },
+  {
+    "title": "A Novel Method for Estimating 3D Pose of a Rigid Object from a Single RGB Image using a Deep Neural Network",
+    "summary": "This paper proposes a novel method for estimating the 3D pose of a rigid object from a single RGB image using a deep neural network. The method is based on a two-stage pipeline: first, generating a set of 3D keypoints using a deep network, and then estimating the object pose using a regression network. The network is trained on the large-scale ScanNet dataset and achieves state-of-the-art performance on several benchmarks.",
+    "technical_keywords": [
+      "3D pose estimation",
+      "single RGB image",
+      "deep neural network",
+      "two-stage pipeline",
+      "ScanNet dataset"
+    ],
+    "core_equations": []
+  },
+  {
+    "title": "3DGS",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
+    "summary": "Parsing failed",
+    "technical_keywords": [],
+    "core_equations": []
+  },
+  {
+    "title": "Qualitative Studies for Tanks and Temples Dataset and Limitations of 2D Gaussian Surfaces Reconstruction",
+    "summary": "This section discusses the qualitative studies conducted for the Tanks and Temples dataset [Knapitsch et al. 2017] and the limitations of 2D Gaussian surfaces reconstruction, specifically in handling semi-transparent surfaces and high light intensity areas.",
+    "technical_keywords": [
+      "Tanks and Temples dataset",
+      "2D Gaussian surfaces reconstruction",
+      "semi-transparent surfaces",
+      "high light intensity"
+    ],
+    "core_equations": []
+  }
+]

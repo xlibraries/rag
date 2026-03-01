@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Software Developer (XR) & Computer Vision Engineer with 3+ years of experience",
+    "summary": "Skilled in C++, WebAssembly, and TypeScript, building performant computer vision libraries for the web using Emscripten, WebGL2, and modern CI/CD workflows. Passionate about XR applications, game development, and performance optimization.",
+    "technical_keywords": [
+      "C++",
+      "WebAssembly",
+      "TypeScript",
+      "Emscripten",
+      "WebGL2",
+      "SLAM",
+      "homography",
+      "pose estimation",
+      "OpenGL/WebGL2",
+      "RAII",
+      "resource management",
+      "polymorphic state machines",
+      "Unity3D",
+      "Azure",
+      "AWS",
+      "GitHub Actions CI/CD",
+      "Docker",
+      "pnpm/npm"
+    ],
+    "core_equations": []
+  }
+]
